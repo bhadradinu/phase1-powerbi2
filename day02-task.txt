@@ -1,0 +1,22 @@
+  DAY 2 : FIRST LOOK AT A DATASET
+
+
+
+DATASET NAME : STUDENT MARK DATASET
+
+
+
+1.NUMBER OF ROWS : 20
+
+2.NUMBER OF COLUMNS : 5
+
+3.COLUMN MEANING:
+  
+  ID     : Number of students.
+  NAME   : Name of students.
+  AGE    : Age of students.
+  COURSE : Course that each student takes.
+  MARK   : Total marks obtained by each student.
+
+4.ONE THING TO SURPRISE : 
+        It helps to identify the marks of all students in one table so that it is easy to understand who scores good marks and who needs more improvement.
